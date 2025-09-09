@@ -1,0 +1,14 @@
+{
+  "kind": "collectionType",
+  "collectionName": "compoundscategory",
+  "info": {
+    "singularName": "compounds",
+    "pluralName": "compoundscategory",
+    "displayName": "compounds"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {}
+}

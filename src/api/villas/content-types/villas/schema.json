@@ -1,0 +1,14 @@
+{
+  "kind": "collectionType",
+  "collectionName": "villascategory",
+  "info": {
+    "singularName": "villas",
+    "pluralName": "villascategory",
+    "displayName": "villas"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {}
+}

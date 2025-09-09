@@ -4,4 +4,17 @@ export default ({ env }) => ({
   app: {
     keys: env.array('APP_KEYS'),
   },
+  webhooks: {
+    populateRelations: false,
+  },
+  settings: {
+    cors: {
+      origin: ['*'],
+    },
+  },
+  allowedHosts: [
+    'localhost',
+    '127.0.0.1',
+    '0ac5ac2db59a.ngrok-free.app', 
+  ],
 });

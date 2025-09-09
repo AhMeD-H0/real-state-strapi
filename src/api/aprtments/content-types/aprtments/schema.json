@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "aprtmentscategory",
+  "info": {
+    "singularName": "aprtments",
+    "pluralName": "aprtmentscategory",
+    "displayName": "aprtments"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "price": {
+      "type": "float"
+    },
+    "city": {
+      "type": "string"
+    }
+  }
+}
